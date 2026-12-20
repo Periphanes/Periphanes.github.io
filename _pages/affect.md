@@ -320,7 +320,7 @@ _styles: >
 
 <div class="proj-hero">
   <h1>Learning What Actions Change:<br>Action Effect Matching for Dynamics-Faithful World Models</h1>
-  <span class="proj-venue">Preprint</span>
+  <span class="proj-venue">ICLR 2027</span>
   <div class="proj-authors">
     <a href="https://periphanes.github.io/">John Won</a><sup>1</sup>,
     <a href="#">Yonghoon Dong</a><sup>1</sup>,
@@ -530,11 +530,11 @@ _styles: >
 <div class="proj-section">
   <h2>BibTeX</h2>
   <div class="proj-bibtex">
-<pre><code>@article{won2026affect,
+<pre><code>@inproceedings{won2026affect,
   title={Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models},
   author={Won, John and Dong, Yonghoon and Shin, Jinwoo},
-  journal={arXiv preprint arXiv:2611.25980},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }</code></pre>
   </div>
 </div>
